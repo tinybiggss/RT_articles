@@ -1,0 +1,930 @@
+{
+  "publication": {
+    "name": "Resilient Tomorrow",
+    "platform": "Substack",
+    "url": "https://resilienttomorrow.substack.com",
+    "author": "Mike Jones",
+    "description": "Practical ideas for building resilience, reducing dependency on fragile systems, and creating stronger, sustainable communities—right where we are.",
+    "subscribers": "1,000+",
+    "generated_date": "2026-02-06",
+    "total_articles": 36
+  },
+  "articles": [
+    {
+      "id": 1,
+      "title": "Building Resilience, One Good Idea at a Time",
+      "subtitle": "A Vision for Resilient Tomorrow",
+      "date_published": "2025-01-22",
+      "url": "https://resilienttomorrow.substack.com/p/building-resilience-one-good-idea",
+      "local_file": "2025-01-22_Building_Resilience_One_Good_Idea_at_a_Time.md",
+      "summary": "The inaugural article introducing Resilient Tomorrow and its mission. The author draws on two decades of systems analysis experience at Microsoft and startups to explain how the same patterns of systemic failure he observed in tech apply to food systems, power grids, and communities. A transformative experience at Burning Man redefined his understanding of wealth as access through community rather than monetary accumulation. The article lays out a vision for building stronger local systems—tool libraries, garden networks, home automation, skill-sharing, and energy harvesting—that grow stronger with use rather than weaker.",
+      "themes": [
+        "systems thinking",
+        "community resilience",
+        "wealth redefinition",
+        "consumption critique",
+        "solarpunk vision",
+        "building alternatives",
+        "introduction"
+      ],
+      "key_sections": [
+        "The Current Moment",
+        "Personal Journey",
+        "Vision for Resilient Tomorrow",
+        "Join the Journey"
+      ],
+      "series": null,
+      "article_type": "foundational"
+    },
+    {
+      "id": 2,
+      "title": "From Mountain Dreams to Urban Reality",
+      "subtitle": "Building Resilience Where We Are",
+      "date_published": "2025-01-24",
+      "url": "https://resilienttomorrow.substack.com/p/from-mountain-dreams-to-urban-reality",
+      "local_file": "2025-01-24_From_Mountain_Dreams_to_Urban_Reality.md",
+      "summary": "The author shares how his dream of retreating to a mountain sanctuary evolved into a commitment to building resilience right where he lives in an urban environment. A neighbor needing help cutting a bike seatpost sparked the idea of a neighborhood tool library—a practical 'good idea' that fosters connection, shared knowledge, and community trust. The article introduces the concept of starting small and scaling through connection, showing how lending tools leads to sharing skills, which leads to building community.",
+      "themes": [
+        "urban resilience",
+        "tool sharing",
+        "neighborhood community",
+        "practical action",
+        "staying put",
+        "small steps"
+      ],
+      "key_sections": [
+        "The Power of Staying Put",
+        "The Neighborhood Tool Library",
+        "From Dream to Reality",
+        "Building Urban Resilience, Together"
+      ],
+      "series": null,
+      "article_type": "personal narrative"
+    },
+    {
+      "id": 3,
+      "title": "Tariffs, Inflation, and Smart Buying",
+      "subtitle": "What You Should Get Now",
+      "date_published": "2025-01-30",
+      "url": "https://resilienttomorrow.substack.com/p/tariffs-inflation-and-smart-buying",
+      "local_file": "2025-01-30_Tariffs_Inflation_and_Smart_Buying.md",
+      "summary": "A timely analysis of incoming February 2025 tariffs on Canada, Mexico, and China, framed through a resilience lens rather than panic buying. The author provides a strategic purchasing framework based on three questions: Does this reduce system dependency? Does it improve long-term sustainability? What's the cost of waiting? The article details the author's own purchases (computers, e-bike, greenhouse) and maps out where prices will rise most, while emphasizing that the best preparation is to need less, not buy more.",
+      "themes": [
+        "economic resilience",
+        "strategic purchasing",
+        "tariffs",
+        "inflation preparation",
+        "supply chain vulnerability",
+        "self-sufficiency"
+      ],
+      "key_sections": [
+        "The Smart Way to Prepare: A Resilient Purchasing Framework",
+        "What We Bought (And Why)",
+        "Where We'll See the Biggest Price Increases",
+        "Beyond the Short-Term: The Bigger Economic Picture",
+        "Invest in Systems, Not Just Stuff"
+      ],
+      "series": null,
+      "article_type": "practical guide"
+    },
+    {
+      "id": 4,
+      "title": "Self-Organization is Resistance: Building the Future Without Asking for Permission",
+      "subtitle": "Building the Future Without Asking for Permission",
+      "date_published": "2025-02-20",
+      "url": "https://resilienttomorrow.substack.com/p/self-organization-is-resistance",
+      "local_file": "2025-02-20_Self-Organization_is_Resistance.md",
+      "summary": "The article argues that true resistance against centralized power comes from building decentralized, self-organizing alternatives rather than through direct confrontation. Drawing on systems thinking, it demonstrates how natural systems thrive through simple rules and adaptive networks. The author advocates for creating parallel systems in food, energy, education, and communication that make centralized control irrelevant, emphasizing that these practical alternatives embody real resistance.",
+      "themes": [
+        "decentralization",
+        "self-organization",
+        "systems thinking",
+        "community resilience",
+        "building alternatives",
+        "local networks",
+        "resistance strategies",
+        "independence from corporate systems"
+      ],
+      "key_sections": [
+        "The Strength of Self-Organization",
+        "Building Alternatives, Not Just Protests",
+        "Self-Organization is a Threat to Centralized Control",
+        "It's Not About Going Off-Grid",
+        "The Future Belongs to the Builders"
+      ],
+      "series": null,
+      "article_type": "philosophical framework"
+    },
+    {
+      "id": 5,
+      "title": "The Game Was Rigged—So Why Are We Still Playing?",
+      "subtitle": "We're a Society of Teenagers",
+      "date_published": "2025-03-06",
+      "url": "https://resilienttomorrow.substack.com/p/the-game-was-rigged-so-why-are-we",
+      "local_file": "2025-03-06_The_Game_Was_Rigged_So_Why_Are_We_Still_Playing.md",
+      "summary": "This article dissects how current systems are deliberately designed to extract value from people while keeping them dependent and exhausted. It outlines five hidden rules of the system that maintain control through debt, resource scarcity, wage suppression, information gatekeeping, and political rigging. Rather than waiting for systemic change, the author calls for building competing local systems in food, energy, skills, knowledge, and mutual aid to make the broken system obsolete.",
+      "themes": [
+        "systemic inequality",
+        "dependency culture",
+        "extractive systems",
+        "wealth inequality",
+        "local resilience",
+        "political corruption",
+        "corporate control",
+        "building alternatives",
+        "mutual aid"
+      ],
+      "key_sections": [
+        "We're a Society of Teenagers",
+        "The System Isn't Broken. It's Working Exactly as Designed",
+        "The Five Hidden Rules of the System",
+        "Growing Up: How We Take Back Control",
+        "This Isn't Just About Surviving Change—It's About Thriving"
+      ],
+      "series": null,
+      "article_type": "systemic critique"
+    },
+    {
+      "id": 6,
+      "title": "AI's Hidden Playbook—Who's Benefitting from the Rules? (Part 1)",
+      "subtitle": "A Personal Wake-Up Call About AI Power",
+      "date_published": "2025-03-18",
+      "url": "https://resilienttomorrow.substack.com/p/ais-hidden-playbookwhos-benefitting",
+      "local_file": "2025-03-18_AIs_Hidden_Playbook_Part_1.md",
+      "summary": "Part 1 of a two-part series examining how AI governance is being shaped to serve existing power structures. The article traces the evolution from Cambridge Analytica-era targeted messaging to today's AI systems capable of influencing behavior at scale. It documents government data collection programs (PRISM, CLOUD Act, TikTok's Project Texas) and federal data ecosystems, then shows real-world examples of AI governance failures in healthcare discrimination, employment bias, and welfare automation disasters with a 93% error rate.",
+      "themes": [
+        "AI governance",
+        "surveillance",
+        "data privacy",
+        "power structures",
+        "algorithmic bias",
+        "government data collection",
+        "digital influence",
+        "democratic accountability"
+      ],
+      "key_sections": [
+        "A Personal Wake-Up Call About AI Power",
+        "The Shifting Landscape of Digital Influence",
+        "The Evolving Data Ecosystem",
+        "The AI Governance Trajectory",
+        "Real-World Stakes: When AI Governance Fails",
+        "Why This Matters: The Stakes of AI Governance"
+      ],
+      "series": "AI's Hidden Playbook (Part 1 of 2)",
+      "article_type": "investigative analysis"
+    },
+    {
+      "id": 7,
+      "title": "AI's Hidden Playbook—Your Role in Shaping Humanity's Future",
+      "subtitle": "AI's Hidden Playbook—Your Role in Shaping Humanity's Future (Part 2)",
+      "date_published": "2025-03-21",
+      "url": "https://resilienttomorrow.substack.com/p/ais-hidden-playbookyour-role-in-shaping",
+      "local_file": "2025-03-21_AIs_Hidden_Playbook_Part_2.md",
+      "summary": "Part 2 provides actionable strategies for building resilience beyond centralized AI. The article outlines six key approaches: supporting open-source AI development, creating community-owned technology (mesh networks, tech co-ops), advocating for algorithmic transparency, leveraging Web3 technologies for decentralized AI governance, building community data cooperatives, and developing personal AI literacy. It highlights specific projects like SingularityNET, Fetch.ai, Bittensor, and Ocean Protocol as promising models for democratic AI governance.",
+      "themes": [
+        "AI governance",
+        "open source",
+        "decentralization",
+        "Web3",
+        "community technology",
+        "data cooperatives",
+        "algorithmic transparency",
+        "digital literacy",
+        "democratic governance"
+      ],
+      "key_sections": [
+        "Building Resilience Beyond Centralized AI",
+        "Support Open-Source AI Development",
+        "Create Community-Owned Technology",
+        "Leverage Web3 Technologies for Decentralized AI Governance",
+        "Build Community Data Cooperatives",
+        "Develop Your AI Literacy",
+        "Web3 Models for AI Governance Worth Watching"
+      ],
+      "series": "AI's Hidden Playbook (Part 2 of 2)",
+      "article_type": "action guide"
+    },
+    {
+      "id": 8,
+      "title": "Stop Waiting for Heroes: How to Build a Resilient Community Before You Need One",
+      "subtitle": "How to Build a Resilient Community Before You Need One",
+      "date_published": "2025-04-02",
+      "url": "https://resilienttomorrow.substack.com/p/stop-waiting-for-heroes",
+      "local_file": "2025-04-02_Stop_Waiting_for_Heroes.md",
+      "summary": "This article addresses the human tendency to wait for external saviors and instead emphasizes grassroots community building as the path to resilience. The author describes practical projects like neighborhood tool-sharing apps and DIY solar installations that demonstrate working alternatives. It stresses that community connection and social bonds are as important as practical skills, and that local solutions become templates others can adapt.",
+      "themes": [
+        "community building",
+        "grassroots action",
+        "local resilience",
+        "practical solutions",
+        "neighborhood cooperation",
+        "DIY energy systems",
+        "social connection",
+        "tool sharing",
+        "self-sufficiency"
+      ],
+      "key_sections": [
+        "Building Resilience from the Ground Up",
+        "Community as the Heart of Resilience",
+        "Real-World Resilience: Solar Power and Beyond",
+        "Why This Matters: Beyond Individual Benefits",
+        "Why Wait for Leaders When We Can Lead?"
+      ],
+      "series": null,
+      "article_type": "call to action"
+    },
+    {
+      "id": 9,
+      "title": "The First System I Changed Was My Own",
+      "subtitle": "How Rebuilding Trust at Home Became a Prototype for Community Systems",
+      "date_published": "2025-04-21",
+      "url": "https://resilienttomorrow.substack.com/p/the-first-system-i-changed-was-my",
+      "local_file": "2025-04-21_The_First_System_I_Changed_Was_My_Own.md",
+      "summary": "This introspective piece uses the author's personal relationship as a metaphor for building functional systems. By moving from conflict avoidance and self-rejection to honest communication and vulnerability, the author found that trust and connection deepened. The article extends this insight to the NeighborhoodShare app, arguing that true community systems must be built on foundations of honesty, generosity, and mutual respect rather than control and extraction.",
+      "themes": [
+        "honest communication",
+        "trust building",
+        "vulnerability",
+        "relationship systems",
+        "interdependence",
+        "community trust",
+        "generosity",
+        "mutual respect",
+        "personal transformation"
+      ],
+      "key_sections": [
+        "The opening personal story of fear and rejection",
+        "What does this have to do with an app?",
+        "Systems that reward honesty over compliance",
+        "Building community trust in practice"
+      ],
+      "series": null,
+      "article_type": "personal narrative"
+    },
+    {
+      "id": 10,
+      "title": "7 Steps to Quietly Exit a System That Wants You Dependent",
+      "subtitle": null,
+      "date_published": "2025-05-06",
+      "url": "https://resilienttomorrow.substack.com/p/7-steps-to-quietly-exit-a-system",
+      "local_file": "2025-05-06_7_Steps_to_Quietly_Exit_a_System_That_Wants_You_Dependent.md",
+      "summary": "A practical action guide providing concrete steps to reduce dependence on extractive systems through food security, energy independence, financial autonomy, education, mutual aid, communication resilience, and community belonging. Each step includes specific, implementable actions and acknowledges that change doesn't require perfection or complete transformation overnight. The article frames these changes as reclaiming personal sovereignty and building collective power.",
+      "themes": [
+        "practical action",
+        "food security",
+        "energy independence",
+        "financial autonomy",
+        "mutual aid",
+        "community organization",
+        "communication resilience",
+        "small wins",
+        "personal sovereignty"
+      ],
+      "key_sections": [
+        "Step 1: Food",
+        "Step 2: Power down dependence",
+        "Step 3: Security isn't money—it's access",
+        "Step 4: Relearn what matters",
+        "Step 5: The real safety net? Each other",
+        "Step 6: Stay in touch when systems fail",
+        "Step 7: Build belonging on your block"
+      ],
+      "series": "7 Steps Series (overview article)",
+      "article_type": "action guide"
+    },
+    {
+      "id": 11,
+      "title": "You Didn't Opt In—You Can Still Opt Out",
+      "subtitle": "How to Reclaim Your Power, Data, and Personal Sovereignty",
+      "date_published": "2025-05-15",
+      "url": "https://resilienttomorrow.substack.com/p/you-didnt-opt-in-you-can-still-opt",
+      "local_file": "2025-05-15_You_Didnt_Opt_In_You_Can_Still_Opt_Out.md",
+      "summary": "This article focuses on digital independence as a critical component of personal sovereignty, arguing that surveillance capitalism operates through convenience and default settings. The author provides four concrete tools for digital privacy: Proton Mail for encrypted communication, Brave browser with DuckDuckGo for anonymous browsing, Signal for secure messaging, and email aliasing for compartmentalized identity. It emphasizes that opting out doesn't require paranoia, just intentional choices.",
+      "themes": [
+        "digital privacy",
+        "data sovereignty",
+        "surveillance capitalism",
+        "digital resistance",
+        "personal agency",
+        "encryption",
+        "anonymous communication",
+        "technology alternatives",
+        "digital disobedience"
+      ],
+      "key_sections": [
+        "Why This Matters Now",
+        "The Coup Already Happened",
+        "Four Small Shifts to Start",
+        "Why This Feels So Hard. And Why That's the Point",
+        "What Comes Next"
+      ],
+      "series": null,
+      "article_type": "practical guide"
+    },
+    {
+      "id": 12,
+      "title": "Every Time I Scroll This Feed, I Remember What's Broken",
+      "subtitle": "Why checking LinkedIn feels like grieving in real-time—and what comes next",
+      "date_published": "2025-05-21",
+      "url": "https://resilienttomorrow.substack.com/p/every-time-i-scroll-this-feed-i-remember",
+      "local_file": "2025-05-21_Every_Time_I_Scroll_This_Feed_I_Remember_Whats_Broken.md",
+      "summary": "Social media feeds like LinkedIn exemplify what's broken in modern systems—endless hustling narratives and desperation masquerading as opportunity. The article critiques how digital platforms amplify systemic dysfunction and commodify human struggle. It asks readers to reflect on what one thing they would change about how we live today, positioning the broken feed as a mirror for broken systems.",
+      "themes": [
+        "social media critique",
+        "systemic dysfunction",
+        "LinkedIn culture",
+        "hustle culture",
+        "digital platforms",
+        "grieving",
+        "broken systems"
+      ],
+      "key_sections": [
+        "Every Time I Scroll This Feed, I Remember What's Broken",
+        "Why checking LinkedIn feels like grieving in real-time—and what comes next"
+      ],
+      "series": null,
+      "article_type": "personal essay"
+    },
+    {
+      "id": 13,
+      "title": "You've Been Trained to Depend on the System for Survival—Here's How to Break Free",
+      "subtitle": "The first step is the simplest: take back your food.",
+      "date_published": "2025-05-30",
+      "url": "https://resilienttomorrow.substack.com/p/youve-been-trained-to-depend-on-the",
+      "local_file": "2025-05-30_Youve_Been_Trained_to_Depend_on_the_System_for_Survival.md",
+      "summary": "Rather than becoming entirely self-sufficient, the real path to freedom is breaking free from the myths systems use to maintain control, starting with food. The article outlines three levels of food independence: minimizing dependency through smart shopping and preservation, rebuilding basic skills like gardening and fermentation, and creating genuine alternatives through community food networks and cooperative gardens.",
+      "themes": [
+        "food sovereignty",
+        "system dependency",
+        "practical independence",
+        "gardening",
+        "food preservation",
+        "community food networks",
+        "three levels of independence"
+      ],
+      "key_sections": [
+        "What the System Doesn't Want You to Notice",
+        "The 3 Levels of the Food Off-Ramp",
+        "Level 1: Minimize Dependency",
+        "Level 2: Rebuild Skills",
+        "Level 3: Create Alternatives"
+      ],
+      "series": "7 Steps Series (Step 1 deep-dive: Food)",
+      "article_type": "practical guide"
+    },
+    {
+      "id": 14,
+      "title": "Convenience Is the Cage: Why Redefining Wealth Is the First Step to Freedom",
+      "subtitle": "Most people think wealth means having money.",
+      "date_published": "2025-06-06",
+      "url": "https://resilienttomorrow.substack.com/p/convenience-is-the-cage-why-redefining",
+      "local_file": "2025-06-06_Convenience_Is_the_Cage.md",
+      "summary": "Wealth is redefined not as money but as access—the ability to meet your needs without forced dependence on centralized systems. Convenience itself has become a cage that traps people in dependency, and true freedom requires challenging the false promise that money solves everything. The article argues that real wealth is measured by what you can do without buying, who you can rely on, and what you can provide for yourself and your community.",
+      "themes": [
+        "wealth redefinition",
+        "convenience trap",
+        "system dependency",
+        "access vs accumulation",
+        "freedom",
+        "autonomy",
+        "consumerism critique"
+      ],
+      "key_sections": [
+        "The System Was Built This Way",
+        "Convenience Is the Cage",
+        "The False Promise of Money as Wealth"
+      ],
+      "series": null,
+      "article_type": "philosophical framework"
+    },
+    {
+      "id": 15,
+      "title": "Power to the People: Reclaiming Your Energy Sovereignty",
+      "subtitle": "Step 2 (article 4) in the '7 Steps to Quietly Exit a System That Wants You Dependent' Series",
+      "date_published": "2025-06-13",
+      "url": "https://resilienttomorrow.substack.com/p/power-to-the-people-reclaiming-your",
+      "local_file": "2025-06-13_Power_to_the_People.md",
+      "summary": "Energy sovereignty is the second step to system independence. This isn't about going completely off-grid but about understanding your dependencies and building backup capacity. The article presents three levels of energy independence: gaining consciousness about energy use and costs, developing backup capability through portable power stations and solar panels, and ultimately generating your own power through home solar and battery systems.",
+      "themes": [
+        "energy sovereignty",
+        "energy independence",
+        "solar power",
+        "backup systems",
+        "utility dependency",
+        "three levels of independence",
+        "practical energy"
+      ],
+      "key_sections": [
+        "Why Power Is Step 2",
+        "What the System Doesn't Want You to Notice",
+        "Level 1: Get Conscious",
+        "Level 2: Gain Backup Capability",
+        "Level 3: Generate Your Own"
+      ],
+      "series": "7 Steps Series (Step 2 deep-dive: Energy)",
+      "article_type": "practical guide"
+    },
+    {
+      "id": 16,
+      "title": "The Imagination Heist: What Did You Really Lose?",
+      "subtitle": "It wasn't your time or your data—they took your ability to imagine something better.",
+      "date_published": "2025-06-24",
+      "url": "https://resilienttomorrow.substack.com/p/the-imagination-heist-what-did-you",
+      "local_file": "2025-06-24_The_Imagination_Heist.md",
+      "summary": "Systems don't steal just time and data—they steal imagination itself, the ability to conceive of something better. This article argues that regaining imagination is the true starting point for transformation, because people aren't resisting change—they just can't imagine what it looks like. The real offramp starts in the mind, and the stories we tell ourselves about what's possible are the most powerful system of all.",
+      "themes": [
+        "imagination",
+        "narrative control",
+        "mental liberation",
+        "systemic conditioning",
+        "vision",
+        "possibility",
+        "story as power"
+      ],
+      "key_sections": [
+        "The Imagination Crisis",
+        "The Real Offramp Starts in the Mind",
+        "The Story Is the System"
+      ],
+      "series": null,
+      "article_type": "philosophical framework"
+    },
+    {
+      "id": 17,
+      "title": "You Wanted Action—Here's What We're Building (And How to Join)",
+      "subtitle": "A peek behind the curtain: NeighborhoodShare beta, Offramp assistant, and what's coming next",
+      "date_published": "2025-07-21",
+      "url": "https://resilienttomorrow.substack.com/p/you-wanted-action-heres-what-were",
+      "local_file": "2025-07-21_You_Wanted_Action_Heres_What_Were_Building.md",
+      "summary": "After building community understanding through previous articles, concrete tools are now available for action. The author shares NeighborhoodShare (a community resource-sharing platform in beta), the Offramp assistant (an AI tool for practical system exit guidance), and invites readers to participate in building practical alternatives to mainstream systems. This marks the transition from theory to implementation.",
+      "themes": [
+        "NeighborhoodShare",
+        "Offramp assistant",
+        "community tools",
+        "platform building",
+        "beta launch",
+        "community participation",
+        "theory to practice"
+      ],
+      "key_sections": [
+        "What I've Been Working On",
+        "Why This Matters",
+        "Ways to Jump In"
+      ],
+      "series": null,
+      "article_type": "project update"
+    },
+    {
+      "id": 18,
+      "title": "The Community Defense Playbook",
+      "subtitle": "Your Complete Guide to Building Communities Too Strong to Sell",
+      "date_published": "2025-08-14",
+      "url": "https://resilienttomorrow.substack.com/p/the-community-defense-playbook",
+      "local_file": "2025-08-14_The_Community_Defense_Playbook.md",
+      "summary": "This comprehensive playbook provides step-by-step strategies and templates for communities to resist displacement and build resilience against predatory real estate practices. It details a seven-step displacement pattern used by investment funds and offers defensive strategies including early warning detection systems, emergency response protocols, case studies of successful resistance, and frameworks for community organizing and governance. The guide emphasizes that community defense is achievable through coordinated action, task distribution, and long-term strategic thinking.",
+      "themes": [
+        "community organizing",
+        "housing displacement",
+        "private equity resistance",
+        "neighborhood defense",
+        "community resilience",
+        "local power building",
+        "tenant protection",
+        "property ownership patterns",
+        "tactical organizing",
+        "strategic autonomy"
+      ],
+      "key_sections": [
+        "Quick Start Guide",
+        "Understanding the Stakes",
+        "The Complete 7-Step Displacement Pattern",
+        "Early Warning Detection System",
+        "Community Defense Strategies",
+        "Legal Tools and Templates",
+        "Case Studies: Communities That Fought Back",
+        "Implementation Roadmaps",
+        "Building Regional Networks"
+      ],
+      "series": null,
+      "article_type": "comprehensive guide",
+      "access": "paid subscribers only"
+    },
+    {
+      "id": 19,
+      "title": "Your Neighborhood Is Being Sold While You Sleep",
+      "subtitle": "The 7-step takeover playbook—why the same moves hit city after city, and how to make yours too strong to sell",
+      "date_published": "2025-08-14",
+      "url": "https://resilienttomorrow.substack.com/p/your-neighborhood-is-being-sold-while",
+      "local_file": "2025-08-14_Your_Neighborhood_Is_Being_Sold_While_You_Sleep.md",
+      "summary": "This article exposes the systematic playbook used by large investment funds like Blackstone's BREIT and Core+ to acquire property clusters in neighborhoods, engineer displacement of existing tenants, and reset market pricing upward by 20-40%. Using San Diego as a case study where Blackstone acquired 5,800 units and raised rents by 38%, the author shows how concentrated ownership creates a modern company town model that extracts wealth from communities. The article also analyzes how coordinated policy and security apparatus enable large-scale redevelopment while ordinary residents lose the social fabric that creates resilience.",
+      "themes": [
+        "real estate speculation",
+        "investor displacement",
+        "gentrification",
+        "community destruction",
+        "private equity extraction",
+        "housing as commodity",
+        "neighborhood takeover patterns",
+        "economic displacement",
+        "policy weaponization",
+        "resistance strategies"
+      ],
+      "key_sections": [
+        "The Spark: The Story That Got Me Digging",
+        "BREIT & Core+ in Plain Language: The New Company Town Model",
+        "The D.C. Test Case: When 'Public Safety' Becomes Private Opportunity",
+        "Why Knowing This Pattern Matters",
+        "The 7-step takeover playbook",
+        "Early Warning Signals"
+      ],
+      "series": null,
+      "article_type": "investigative analysis"
+    },
+    {
+      "id": 20,
+      "title": "What Happens When Neighbors Build Their Own Power Grid",
+      "subtitle": "Rising bills aren't the end of the story. They're the beginning of a movement to build what private equity can't own, buy, or control.",
+      "date_published": "2025-08-28",
+      "url": "https://resilienttomorrow.substack.com/p/were-building-our-own-power-gridbecause",
+      "local_file": "2025-08-28_What_Happens_When_Neighbors_Build_Their_Own_Power_Grid.md",
+      "summary": "The article chronicles how rising utility bills and private equity control of energy infrastructure sparked a neighborhood initiative to build a cooperative solar power system. The author documents a practical plan to establish affordable, community-owned renewable energy while reducing dependence on utilities like PG&E that profit from high rates and unfavorable NEM policies. The project serves as a model for neighborhood energy independence, combining DIY installation, used commercial panels, and battery backup to create resilience at the block level while laying groundwork for a formal energy cooperative.",
+      "themes": [
+        "energy independence",
+        "community power generation",
+        "private equity extraction",
+        "utility reform",
+        "DIY renewable energy",
+        "neighborhood resilience",
+        "energy sovereignty",
+        "economic resistance",
+        "collective infrastructure"
+      ],
+      "key_sections": [
+        "The Perfect Storm is Already Here",
+        "Starting With What We Had",
+        "The Plan: From Frustration to Blueprint",
+        "Why This Matters Beyond Power Bills",
+        "What Comes Next: Energy Cooperative",
+        "Your Turn"
+      ],
+      "series": null,
+      "article_type": "case study"
+    },
+    {
+      "id": 21,
+      "title": "7 Pillars to Loosen the System's Grip on You—Without Burning It Down",
+      "subtitle": "You don't have to drop out. You can build in parallel.",
+      "date_published": "2025-12-16",
+      "url": "https://resilienttomorrow.substack.com/p/7-pillars-to-loosen-the-systems-grip",
+      "local_file": "2025-12-16_7_Pillars_to_Loosen_the_Systems_Grip.md",
+      "summary": "This article presents a framework of seven interconnected pillars for building personal and community resilience within existing systems rather than through total rejection. The pillars—food sovereignty, energy autonomy, local wealth systems, knowledge stewardship, communication independence, mutual aid, and hyperlocal community—create parallel infrastructure that reduces dependence on centralized systems. The author argues that resilience emerges as a collective property when people specialize in different capabilities and share resources, and that this foundation enables stronger civic engagement and political influence.",
+      "themes": [
+        "resilience building",
+        "system alternatives",
+        "self-sufficiency",
+        "community capacity",
+        "knowledge preservation",
+        "local economics",
+        "food production",
+        "energy independence",
+        "mutual aid networks",
+        "decentralization"
+      ],
+      "key_sections": [
+        "What This Is (and What It Isn't)",
+        "Before the Pillars: A Reality Check",
+        "Pillar Group 1: Material Foundations (Food Sovereignty, Energy Autonomy)",
+        "Pillar Group 2: Capacity & Leverage (Local Wealth Systems, Knowledge Stewardship, Communication Independence)",
+        "Pillar Group 3: Social Infrastructure (Mutual Aid, Hyperlocal Community)"
+      ],
+      "series": null,
+      "article_type": "framework"
+    },
+    {
+      "id": 22,
+      "title": "What Sign Are You Still Putting in the Window?",
+      "subtitle": "A Prime Minister just said the quiet part out loud—and it changes what pretending costs",
+      "date_published": "2026-01-21",
+      "url": "https://resilienttomorrow.substack.com/p/what-sign-are-you-still-putting-in",
+      "local_file": "2026-01-21_What_Sign_Are_You_Still_Putting_in_the_Window.md",
+      "summary": "This article references Canadian Prime Minister Mark Carney's recognition that systemic rupture is occurring and nostalgia cannot guide policy forward, then translates his framework for national strategic autonomy to community-level action. The author argues that the seven pillars of community resilience directly parallel Carney's prescription for countries to build energy sovereignty, food security, and diverse coalitions. The piece challenges readers to stop performing compliance with systems they know are broken and instead build local capacity that creates both resilience and political power.",
+      "themes": [
+        "system rupture",
+        "strategic autonomy",
+        "living within a lie",
+        "community organization",
+        "political power building",
+        "resistance through action",
+        "local governance",
+        "defensive infrastructure",
+        "shared narratives",
+        "collective coordination"
+      ],
+      "key_sections": [
+        "The Green Grocer's Sign",
+        "He's Naming What We All See",
+        "Strategic Autonomy Isn't Just for Nations",
+        "Why This Matters for Governance (Not Just Survival)",
+        "So What Sign Are You Taking Down?"
+      ],
+      "series": null,
+      "article_type": "analysis and call to action"
+    },
+    {
+      "id": 23,
+      "title": "What Sign Are You Still Putting in the Window?",
+      "subtitle": "A Prime Minister just said the quiet part out loud&#8212;and it changes what pretending costs",
+      "date_published": "2026-01-21",
+      "url": "https://resilienttomorrow.substack.com/p/what-sign-are-you-still-putting-in",
+      "local_file": "2026-01-21_What_Sign_Are_You_Still_Putting_In_The_Window.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 24,
+      "title": "7 Pillars to Loosen the System's Grip on You—Without Burning It Down",
+      "subtitle": "You don't have to drop out. You can build in parallel.",
+      "date_published": "2025-12-16",
+      "url": "https://resilienttomorrow.substack.com/p/7-pillars-to-loosen-the-systems-grip",
+      "local_file": "2025-12-16_7_Pillars_To_Loosen_The_Systems_Grip_On_You_Without_Burning_It_Down.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 25,
+      "title": "You Wanted Action—Here’s What We’re Building (And How to Join)",
+      "subtitle": "A peek behind the curtain: NeighborhoodShare beta, Offramp assistant, and what&#8217;s coming next",
+      "date_published": "2025-07-21",
+      "url": "https://resilienttomorrow.substack.com/p/you-wanted-actionheres-what-were",
+      "local_file": "2025-07-21_You_Wanted_Action_Heres_What_Were_Building_And_How_To_Join.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 26,
+      "title": "The Imagination Heist: What Did You Really Lose?",
+      "subtitle": "It wasn&#8217;t your time or your data&#8212;they took your ability to imagine something better.",
+      "date_published": "2025-06-24",
+      "url": "https://resilienttomorrow.substack.com/p/imagination-was-the-first-thing-they",
+      "local_file": "2025-06-24_The_Imagination_Heist_What_Did_You_Really_Lose.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 27,
+      "title": "Power to the People: Reclaiming Your Energy Sovereignty",
+      "subtitle": "Step 2 (article 4) in the &#8220;7 Steps to Quietly Exit a System That Wants You Dependent&#8221; Series",
+      "date_published": "2025-06-13",
+      "url": "https://resilienttomorrow.substack.com/p/power-to-the-people-reclaiming-your",
+      "local_file": "2025-06-13_Power_To_The_People_Reclaiming_Your_Energy_Sovereignty.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 28,
+      "title": "Convenience Is the Cage: Why Redefining Wealth Is the First Step to Freedom",
+      "subtitle": "Most people think wealth means having money.",
+      "date_published": "2025-06-06",
+      "url": "https://resilienttomorrow.substack.com/p/convenience-is-the-cage",
+      "local_file": "2025-06-06_Convenience_Is_The_Cage_Why_Redefining_Wealth_Is_The_First_Step_To_Freedom.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 29,
+      "title": "You’ve Been Trained to Depend on the System for Survival—Here’s How to Break Free",
+      "subtitle": "The first step is the simplest: take back your food.",
+      "date_published": "2025-05-30",
+      "url": "https://resilienttomorrow.substack.com/p/youve-been-trained-to-depend-on-the",
+      "local_file": "2025-05-30_Youve_Been_Trained_To_Depend_On_The_System_For_Survival_Heres_How_To_Break_Free.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 30,
+      "title": "7 Steps to Quietly Exit a System That Wants You Dependent",
+      "subtitle": "If you&#8217;ve ever thought, &#8220;This can&#8217;t be it,&#8221; you&#8217;re right.",
+      "date_published": "2025-05-06",
+      "url": "https://resilienttomorrow.substack.com/p/7-steps-to-quietly-exit-a-system",
+      "local_file": "2025-05-06_7_Steps_To_Quietly_Exit_A_System_That_Wants_You_Dependent.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 31,
+      "title": "Stop Waiting for Heroes",
+      "subtitle": "How to Build a Resilient Community Before You Need One",
+      "date_published": "2025-04-02",
+      "url": "https://resilienttomorrow.substack.com/p/stop-waiting-for-heroes",
+      "local_file": "2025-04-02_Stop_Waiting_For_Heroes.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 32,
+      "title": "AI's Hidden Playbook—Your Role in Shaping Humanity's Future",
+      "subtitle": "AI's Hidden Playbook&#8212;Your Role in Shaping Humanity's Future (Part 2)",
+      "date_published": "2025-03-21",
+      "url": "https://resilienttomorrow.substack.com/p/ais-hidden-playbookyour-role-in-shaping",
+      "local_file": "2025-03-21_Ais_Hidden_Playbook_Your_Role_In_Shaping_Humanitys_Future.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 33,
+      "title": "AI's Hidden Playbook—Who's Benefitting from the Rules? (Part 1)",
+      "subtitle": "A Personal Wake-Up Call About AI Power",
+      "date_published": "2025-03-18",
+      "url": "https://resilienttomorrow.substack.com/p/ais-hidden-playbookwhos-benefitting",
+      "local_file": "2025-03-18_Ais_Hidden_Playbook_Whos_Benefitting_From_The_Rules_Part_1.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 34,
+      "title": "The Game Was Rigged—So Why Are We Still Playing?",
+      "subtitle": "We&#8217;re a Society of Teenagers",
+      "date_published": "2025-03-07",
+      "url": "https://resilienttomorrow.substack.com/p/the-game-was-riggedso-why-are-we",
+      "local_file": "2025-03-07_The_Game_Was_Rigged_So_Why_Are_We_Still_Playing.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 35,
+      "title": "Self-Organization is Resistance",
+      "subtitle": "Building the Future Without Asking for Permission",
+      "date_published": "2025-02-20",
+      "url": "https://resilienttomorrow.substack.com/p/self-organization-is-resistance",
+      "local_file": "2025-02-20_Self_Organization_Is_Resistance.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    },
+    {
+      "id": 36,
+      "title": "Tariffs, Inflation, and Smart Buying",
+      "subtitle": "What You Should Get Now",
+      "date_published": "2025-01-30",
+      "url": "https://resilienttomorrow.substack.com/p/tariffs-inflation-and-smart-buying",
+      "local_file": "2025-01-30_Tariffs_Inflation_And_Smart_Buying.md",
+      "summary": "",
+      "themes": [],
+      "key_sections": [],
+      "series": null,
+      "article_type": ""
+    }
+  ],
+  "thematic_index": {
+    "community_building": [
+      1,
+      2,
+      4,
+      8,
+      9,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "food_sovereignty": [
+      10,
+      13,
+      15,
+      21
+    ],
+    "energy_independence": [
+      8,
+      10,
+      15,
+      20,
+      21
+    ],
+    "digital_privacy_and_AI": [
+      6,
+      7,
+      11,
+      16
+    ],
+    "systemic_critique": [
+      5,
+      12,
+      14,
+      16,
+      19
+    ],
+    "practical_guides": [
+      3,
+      10,
+      11,
+      13,
+      15,
+      18
+    ],
+    "personal_narratives": [
+      1,
+      2,
+      9,
+      12
+    ],
+    "housing_and_displacement": [
+      18,
+      19
+    ],
+    "wealth_redefinition": [
+      1,
+      14
+    ],
+    "political_resistance": [
+      4,
+      5,
+      22
+    ]
+  },
+  "series_tracker": {
+    "7_Steps_Series": {
+      "overview": 10,
+      "step_1_food": 13,
+      "step_2_energy": 15,
+      "notes": "Steps 3-7 deep-dive articles have not yet been published as standalone pieces"
+    },
+    "AI_Hidden_Playbook": {
+      "part_1": 6,
+      "part_2": 7
+    }
+  },
+  "key_projects_mentioned": {
+    "NeighborhoodShare": {
+      "description": "Community resource-sharing platform built by the author",
+      "status": "Beta",
+      "first_mentioned": 9,
+      "articles": [
+        9,
+        17
+      ]
+    },
+    "Offramp_Assistant": {
+      "description": "AI assistant providing guidance for exiting dependency on extractive systems",
+      "first_mentioned": 17,
+      "articles": [
+        17
+      ]
+    },
+    "Neighborhood_Tool_Library": {
+      "description": "Physical tool-sharing system using Notion database and NFC tags",
+      "first_mentioned": 2,
+      "articles": [
+        2,
+        8
+      ]
+    },
+    "Community_Solar_Cooperative": {
+      "description": "Neighborhood-level cooperative solar power installation and energy sharing",
+      "first_mentioned": 20,
+      "articles": [
+        15,
+        20
+      ]
+    }
+  }
+}

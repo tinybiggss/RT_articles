@@ -1,0 +1,13 @@
+services:
+  rt-pipeline:
+    build: .
+    container_name: rt-pipeline
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Mount RT_articles directory so the container can read/write articles and JSON
+      - ../:/data
+    working_dir: /app
+    environment:
+      - PYTHONUNBUFFERED=1
